@@ -1,0 +1,111 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: black;
+}
+.container{
+    display: flex;
+    justify-content: space-evenly;
+    width: 90%;
+    height: 90vh;
+    background:linear-gradient(to left, lightblue,blue) ;
+}
+.card{
+    width: 320px;
+    height: 500px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+    transition: all 0.2s ease-in;
+    &:hover{
+        transform: scale(1.02);
+    }
+}
+.card .couve{
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+.logo img{
+    width: 20%;
+    border-radius: 50%;
+    height: 10vh;
+    
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 30px 10px 10px;
+}
+.logo .nom{
+    font-size: 14px;
+    font-weight: bold;
+}
+.card .voir{
+    padding: 10px;
+    background-color: lightblue;
+    border-radius: 10px;
+    width: 40%;
+    margin: 15px 10px 10px 10px;
+    color: white;
+}
+.card .text{
+    margin: 10px;
+}
+.card h2{
+    margin: 10px;
+}
+@media screen and (max-width:600px){
+    .card{
+        width: 230px;
+        height: 420px;
+        
+    }
+    .container{
+      flex-wrap: wrap;
+      justify-content: space-around;
+      width: 300px;
+      /* height: auto; */
+      align-items: center;
+      overflow: auto;
+    }
+    .card .voir{
+        width: 80px;
+        font-size: 10px;
+        text-align: center;
+    }
+    .card h2{
+        font-size: 16px;
+    }
+    .logo img{
+        width: 50px;
+        height: 50px;
+    }
+    
+}
+@media screen and (min-width: 601px) and (max-width: 1024px){
+        .container{
+            width: 700px;
+            flex-wrap: wrap;
+            overflow: auto;
+        }
+        .logo img{
+            width: 40px;
+            height: 40px;
+        }
+        .card{
+            width: 250px;
+        }
+        .card .text{
+            font-size: 20px;
+        }
+    }
